@@ -134,7 +134,8 @@ p{margin:0 0 1em}
 .selo svg.giro text{font-family:var(--sans);font-size:8.4px;font-weight:700;fill:var(--tinta)}
 .selo .nota{position:relative;text-align:center;line-height:1}
 .selo .nota b{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,3.6vw,2.4rem);display:block}
-.selo .nota small{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.selo .nota{max-width:60%}
+.selo .nota small{display:block;font-size:.66rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;line-height:1.2;margin-top:2px}
 @keyframes giro{to{transform:rotate(360deg)}}
 .brilho{position:absolute;color:var(--rosa);animation:brilha 3.6s ease-in-out infinite}
 .brilho.b1{width:42px;top:2%;right:4%}
@@ -388,7 +389,9 @@ a.canal:hover{background:rgba(255,255,255,.12)}
  .topo .status span.longo{display:none}
  .logo .marca{height:30px}
  .hero .acoes .btn{flex:1 1 100%}
- .selo{width:38%;left:-2%}
+ .selo{width:42%;left:-2%}
+ .selo .nota small{font-size:.56rem;letter-spacing:0}
+ .selo .nota b{font-size:1.6rem}
  .doces{grid-template-columns:minmax(0,1fr)}
  .campos{grid-template-columns:minmax(0,1fr)}
  .sabor-escolhido{grid-template-columns:96px minmax(0,1fr);gap:14px}
@@ -461,7 +464,7 @@ a.canal:hover{background:rgba(255,255,255,.12)}
    <div class="foto"><img src="img/choux-bandeja.jpg" width="1050" height="1400" alt="Choux cream de vários sabores numa bandeja coral, na mesa da Carolis" fetchpriority="high"></div>
    <div class="selo" aria-label="Nota 5,0 no Google, 164 avaliações">
     <svg class="giro" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="circ" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text><textPath href="#circ" textLength="232" lengthAdjust="spacing">RUA PURPURINA 332 · VILA MADALENA ·</textPath></text></svg>
-    <div class="nota"><b>5,0</b><small>164 avaliações</small></div>
+    <div class="nota"><b>5,0</b><small>164<br>avaliações</small></div>
    </div>
    <svg class="brilho b1" viewBox="0 0 40 40" aria-hidden="true"><use href="#i-estrela" class="estrela"/></svg>
    <svg class="brilho b2" viewBox="0 0 40 40" aria-hidden="true"><use href="#i-estrela" class="estrela"/></svg>
