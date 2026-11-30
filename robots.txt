@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://carolisconfeitaria.vercel.app/sitemap.xml
