@@ -28,7 +28,7 @@ h1 em{{color:#d9a5ac}}
 </style></head><body>
 <div class="esq">{MARCA}<div class="conf">CONFEITARIA</div>
 <h1>Uma <em>pausa doce</em> na Rua Purpurina, Vila Madalena.</h1>
-<div class="selos"><span class="r">5,0 no Google</span><span>Encomendas de festa</span></div></div>
+<div class="selos"><span class="r">5,0 no Google (164)</span><span>Encomendas de festa</span></div></div>
 <div class="foto"><img src="{IMG}/choux-bandeja.jpg"></div>
 <svg class="b" style="left:640px;top:60px" viewBox="0 0 40 40"><path d="M20 0c1.2 10.6 4.4 15 20 20-15.6 5-18.8 9.4-20 20-1.2-10.6-4.4-15-20-20C15.6 15 18.8 10.6 20 0z"/></svg>
 <svg class="b" style="left:1120px;top:520px;width:30px;fill:#fff" viewBox="0 0 40 40"><path d="M20 0c1.2 10.6 4.4 15 20 20-15.6 5-18.8 9.4-20 20-1.2-10.6-4.4-15-20-20C15.6 15 18.8 10.6 20 0z"/></svg>
